@@ -47,7 +47,7 @@ Preto z neho musí byť úplne jasné, čo sa bude programovať a hlavne AKO._
 * _Samotný návrh: UML Class a UML Component diagram (Juro); 
 UML State alebo UML Sequence diagram (Jožko);
 Rozdelenie aplikácie na moduly a ich interfejsy, prehľad využitých technológií (Erik);
-Vysvetlenie architektúry aplikácie (Soňka alebo Jožko);
+Vysvetlenie architektúry aplikácie (Jožko);
 Analýza cieľového prostredia pri nasadení do prevádzky (Soňka);_
 
 
