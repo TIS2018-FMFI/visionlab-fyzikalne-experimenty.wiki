@@ -30,7 +30,7 @@ Screenshoty:
 
 **3. Prezentácia Soňkinho výskumu**
 
-_Našla teda všetky veličiny, keď počítame rýchlosť -> tak aj potenciálnu, kinetickú energiu. Máme vzorce ku všetkému, maximálna výchylka sa bude počítať cez napr. potenciálnu energiu_
+_Našla teda všetky veličiny, keď počítame rýchlosť -> tak aj potenciálnu, kinetickú energiu. Máme vzorce ku všetkému, maximálna výchylka sa bude počítať cez napr. potenciálnu energiu._
 
 **4. Diskusia ohľadom návrhu**
 
@@ -42,12 +42,12 @@ _Keďže ešte chýba niekoľko vecí z Návrhu, úlohy máme rozdelené._
 
 **6. Naplánovanie práce do ďalšieho stretnutia**
 
-* _(Všetci) pošlú Jurovi svoju predstavu o modulom/komponentoch_
+* _(Všetci) pošlú Jurovi svoju predstavu o moduloch/komponentoch_
 * _(Juro) v náväznosti na to dokreslí Component diagram._
 * _(Juro) pokúsi sa už uzavrieť Návrh t.j. uploadnúť poslednú verziu na review s p. Petrovičom._
 * _(Jožko) bude pokračovať v úmornej snahe rozchodiť poskytnutú triedu od zadávateľa._
 * _(Soňka) zocelí dokumentáciu ohľadom fyzikálnych veličín, postne do docs, ostatní naštudujú._
-* _(Erik) poskytne dokumentáciu, ako rozchodil rozoznávanie farby/objektu a detekoval stred, ostatní naštudujú._
+* _(Erik) poskytne dokumentáciu (aj kód), ako rozchodil rozoznávanie farby/objektu a detekoval stred, ostatní naštudujú._
 
 
 **spísal:** Juro
