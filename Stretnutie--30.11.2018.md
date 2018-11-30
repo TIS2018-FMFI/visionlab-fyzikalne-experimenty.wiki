@@ -30,11 +30,11 @@ _Dohodli sme sa na VS 2017 a OpenCV, Erik sa pozrie na dodanú triedu, či to ro
 
 _Juro sa do toho cez víkend pustí, ak nebude stíhať, pomôžu kolegovia. Treba pokryť všetky požiadavky v špecifikácii._
 
-**5. Diskusia ohľadom ďalšej práce**
+**6. Diskusia ohľadom ďalšej práce**
 
 _Testovacie scenáre, programovanie, ..._
 
-**6. Naplánovanie práce do ďalšieho stretnutia**
+**7. Naplánovanie práce do ďalšieho stretnutia**
 
 * _(Jožko) Bude spolu s Jurom pracovať na GUI, čiže sa treba zoznámiť s MFC detailne._
 * _(Jožko) Začne programovať triedu Dataset, kde budú uložené všetky záznamy z merania, t.j. časové body a jednotlivé hodnoty veličín._
