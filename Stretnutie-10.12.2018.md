@@ -26,9 +26,9 @@ https://www.gigasoft.com/mfcchartinglibrary.html
 ***
 
 
-**2. Diskusia o programovaní **
+**2. Diskusia o programovaní**
 
-_Každý bude pokračovať, vieme čo treba robiť. _
+_Každý bude pokračovať, vieme čo treba robiť._
 
 
 
